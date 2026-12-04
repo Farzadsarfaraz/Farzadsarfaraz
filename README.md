@@ -98,5 +98,3 @@ sap   S/4HANA · ABAP OO · ABAP Cloud · CDS Views · RAP · Fiori · BTP
 ### `> ./contact.sh`
 
 **Write me. I reply.** → [Farzadsarfarazwvo@gmail.com](mailto:Farzadsarfarazwvo@gmail.com)
-
-<sub>handmade in München</sub>
