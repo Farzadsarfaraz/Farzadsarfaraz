@@ -11,13 +11,6 @@
 
 <br/>
 
-<table>
-<tr>
-<td width="200" valign="top">
-<img src="https://portfolio-xn4u.vercel.app/me.jpg" width="180" alt="Farzad at his desk, München" />
-</td>
-<td valign="top">
-
 <sub>`01 — ABOUT`</sub>
 
 ### I build fast, modern web apps with clean interfaces, solid backends and *AI-powered* features.
@@ -25,10 +18,6 @@
 I work where product, code and AI meet — from the first sketch to launch. Right now that means RAG platforms, LLM integrations and assistants inside real products.
 
 <sub>Deutsch · English</sub>
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -60,70 +49,75 @@ I work where product, code and AI meet — from the first sketch to launch. Righ
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<p align="center"><a href="https://gpt.addfame.ai"><img src="https://portfolio-xn4u.vercel.app/img/agency-ai-signin.jpg" width="420" alt="Agency AI" /></a></p>
+<sub><code>01 / LIVE · ADDFAME · FEATURED</code></sub>
+<h4>Agency AI</h4>
+<p>Multi-tenant RAG workspace: agency teams chat with their own documents, get answers with sources and switch between GPT, Claude and Gemini.</p>
+<sub>Next.js · TypeScript · RAG · Prisma · PostgreSQL · Docker · S3</sub><br/>
+<a href="https://gpt.addfame.ai"><b>gpt.addfame.ai ↗</b></a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<img src="https://portfolio-xn4u.vercel.app/img/octagon-signin.jpg" width="100%" alt="Octagon Creator Portal" />
-
-<sub>`01 / LIVE · ADDFAME`</sub>
-#### Octagon Creator Portal
-Brings creators, managers, brands and the agency into one place — campaigns, content, payouts, social login and an AI assistant.
-
+<a href="https://octagon.addfame.ai"><img src="https://portfolio-xn4u.vercel.app/img/octagon-signin.jpg" width="100%" alt="Octagon Creator Portal" /></a>
+<br/><br/>
+<sub><code>02 / LIVE · ADDFAME</code></sub>
+<h4>Octagon Creator Portal</h4>
+<p>Creators, managers, brands and the agency in one place: campaigns, content, payouts and an AI assistant.</p>
 <sub>Next.js · TypeScript · PostgreSQL · OAuth</sub><br/>
 <a href="https://octagon.addfame.ai"><b>octagon.addfame.ai ↗</b></a>
 </td>
 <td width="50%" valign="top">
-<img src="https://dokht.vercel.app/demo/hero-dokht-shirt.2c4baf8f.jpg" width="100%" alt="DOKHT" />
-
-<sub>`02 / LIVE · SOLO`</sub>
-#### DOKHT
-Clothes sewn by women in Afghanistan who are learning tailoring — every order funds their training. Shop, accounts, tracking, returns, admin.
-
+<a href="https://dokht.vercel.app"><img src="https://dokht.vercel.app/demo/hero-dokht-shirt.2c4baf8f.jpg" width="100%" alt="DOKHT" /></a>
+<br/><br/>
+<sub><code>03 / LIVE · SOLO</code></sub>
+<h4>DOKHT</h4>
+<p>Clothes sewn by women in Afghanistan who are learning tailoring. Every order funds their training.</p>
 <sub>Next.js · Tailwind · Stripe · PayPal</sub><br/>
 <a href="https://dokht.vercel.app"><b>dokht.vercel.app ↗</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://portfolio-xn4u.vercel.app/img/influencerframe-1.jpg" width="100%" alt="InfluencerFrame" />
-
-<sub>`03 / LIVE · SOLO`</sub>
-#### InfluencerFrame
-Influencer marketing platform for brands and agencies — search with filters, favorites, analytics and campaign tracking.
-
+<a href="https://influencer-pro-main.vercel.app/"><img src="https://portfolio-xn4u.vercel.app/img/influencerframe-1.jpg" width="100%" alt="InfluencerFrame" /></a>
+<br/><br/>
+<sub><code>04 / LIVE · SOLO</code></sub>
+<h4>InfluencerFrame</h4>
+<p>Influencer marketing platform for brands and agencies: search, favorites, analytics and campaign tracking.</p>
 <sub>Next.js · Prisma · PostgreSQL · NextAuth</sub><br/>
 <a href="https://influencer-pro-main.vercel.app/"><b>Live demo ↗</b></a>
 </td>
 <td width="50%" valign="top">
-<img src="https://portfolio-xn4u.vercel.app/img/uniqueshop-1.jpg" width="100%" alt="uniqueshop" />
-
-<sub>`04 / LIVE · SOLO`</sub>
-#### uniqueshop
-E-commerce for fashion and accessories — catalog, cart, checkout, customer accounts and admin panel.
-
+<a href="https://top-conline-93nt-git-main-farzads-projects-ced4196b.vercel.app/"><img src="https://portfolio-xn4u.vercel.app/img/uniqueshop-1.jpg" width="100%" alt="uniqueshop" /></a>
+<br/><br/>
+<sub><code>05 / LIVE · SOLO</code></sub>
+<h4>uniqueshop</h4>
+<p>E-commerce for fashion and accessories: catalog, cart, checkout, customer accounts and admin panel.</p>
 <sub>React · Redux · Node.js · MongoDB</sub><br/>
 <a href="https://top-conline-93nt-git-main-farzads-projects-ced4196b.vercel.app/"><b>Live demo ↗</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://github.com/Farzadsarfaraz/Farzadsarfaraz/raw/main/1749288724039.jpeg" width="100%" alt="Study Inquiry Manager" />
-
-<sub>`05 / TEAM · HFP MÜNCHEN`</sub>
-#### Study Inquiry Manager
-A system for Hochschule für Politik München to handle study inquiries in one place. Built with Digitalschmiede Bayern.
-
-<sub>React · Node.js · MongoDB · Tailwind</sub>
+<p align="center"><img src="https://github.com/Farzadsarfaraz/Farzadsarfaraz/raw/main/1749288724039.jpeg" width="243" height="240" alt="Study Inquiry Manager" /></p>
+<sub><code>06 / TEAM · HFP MÜNCHEN</code></sub>
+<h4>Study Inquiry Manager</h4>
+<p>Handles study inquiries for Hochschule für Politik München in one place. Built with Digitalschmiede Bayern.</p>
+<sub>React · Node.js · MongoDB · Tailwind</sub><br/>
+<sub><b>Private project</b></sub>
 </td>
-<td width="50%" valign="top" align="center">
-<img src="https://portfolio-xn4u.vercel.app/img/familyhub-screen.jpg" width="150" alt="FamilyHub" />
-
-<p align="left"><sub><code>06 / MOBILE</code></sub></p>
-<h4 align="left">FamilyHub</h4>
-<p align="left">Family app with shared calendar, real-time chat, tasks and an AI household assistant.<br/><sub>React Native · Expo · NestJS · OpenAI</sub></p>
+<td width="50%" valign="top">
+<p align="center"><img src="https://portfolio-xn4u.vercel.app/img/familyhub-screen.jpg" width="104" height="240" alt="FamilyHub" /></p>
+<sub><code>07 / MOBILE</code></sub>
+<h4>FamilyHub</h4>
+<p>Family app with a shared calendar, real-time chat, tasks, reminders and an AI household assistant.</p>
+<sub>React Native · Expo · NestJS · OpenAI</sub><br/>
+<sub><b>Private project</b></sub>
 </td>
 </tr>
 </table>
 
-<sub>`+ ALSO`</sub> &nbsp; **Agency AI** — multi-tenant RAG workspace where agency teams chat with their own documents, with sources and GPT / Claude / Gemini. Built at Addfame. &nbsp;[**gpt.addfame.ai ↗**](https://gpt.addfame.ai)
 
 <br/>
 
